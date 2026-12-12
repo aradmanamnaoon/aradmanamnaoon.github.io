@@ -127,18 +127,18 @@ class PortfolioGeneratorTests(unittest.TestCase):
         self.assertNotIn("volumetric cardiac MRI segmentation pipeline using PyTorch", rendered)
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("AI engineering.", home)
-        self.assertIn("For research.", home)
+        self.assertIn("For brain &amp; behavior.", home)
         self.assertIn("research-collaboration", home)
         self.assertNotIn('<img src="/assets/images/ai-psychology-neuroscience-map.svg"', home)
-        self.assertIn("neuroscience independently", home)
-        for focus_id in ("research-software", "research-statistics", "research-medical-ai", "research-nlp"):
+        self.assertIn("neuroscience and psychology", home)
+        for focus_id in ("research-neuroscience", "research-psychology", "research-methods", "research-ai"):
             self.assertIn('id="' + focus_id + '"', home)
         self.assertEqual(home.count('class="story-panel"'), 6)
         self.assertIn("og-image.jpg", home)
         self.assertNotIn("https://github.com/AradMn", home)
         discovery = (ROOT / "llms.txt").read_text(encoding="utf-8")
-        self.assertIn("## Current research interests", discovery)
-        for topic in ("Research software", "Quantitative psychology", "Independent neuroscience study"):
+        self.assertIn("## Scientific direction: neuroscience and psychology", discovery)
+        for topic in ("Neuroscience", "Psychology", "Behavioral research methods"):
             self.assertIn(topic, discovery)
         for forbidden in ("neuroimaging", "computational neuroscience", "neuroinformatics", "neuropharmacology", "brain genomics"):
             self.assertNotIn(forbidden, home.lower())

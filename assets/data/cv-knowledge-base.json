@@ -1,5 +1,5 @@
 {
-  "knowledgeVersion": "2026-11-09.1",
+  "knowledgeVersion": "2026-12-12.1",
   "profile": {
     "name": "Seyyed Arad Hosseini Moghaddam",
     "titles": [
@@ -8,8 +8,8 @@
       "Machine Learning Engineer"
     ],
     "location": "Iran",
-    "professional_identity": "AI engineer and data scientist with documented work in medical imaging, deep learning, language models, NLP, RAG, agentic AI and reproducible evaluation. Independently studying psychology and neuroscience, with interests in quantitative psychology, reproducible research software and other data-science applications.",
-    "about": "Arad developed a technical foundation in AI engineering, including 3D cardiac MRI segmentation, Persian language models and research-software systems. He is independently studying neuroscience and psychology and exploring careful quantitative research methods. His public projects document methods, evidence and limitations without claiming completed biomedical or clinical studies.",
+    "professional_identity": "AI engineer and data scientist whose scientific interests center on neuroscience and psychology, especially cognition, memory, emotion, learning and behavior. Independently studying these fields while maintaining documented technical work in behavioral data analysis, medical imaging, deep learning, NLP, agentic AI and reproducible research software.",
+    "about": "Arad studies neuroscience and psychology independently, focusing on how neural systems relate to cognition, emotion and behavior and how psychological questions can be investigated. His established technical work includes 3D cardiac MRI segmentation, Persian language models, statistical analyses and research-software systems. Published engineering results are separate from his ongoing scientific study and future research goals.",
     "main_specializations": [
       "Deep Learning",
       "Machine Learning",
@@ -34,8 +34,8 @@
     }
   },
   "professional_summary": {
-    "short": "AI engineer and data scientist developing language models, medical-imaging pipelines, research software and reproducible statistical workflows.",
-    "long": "Arad builds reproducible machine-learning systems with documented projects in medical imaging, language modeling, NLP, RAG and agentic AI. His research interests include quantitative psychology, reproducible research software and statistical analysis for humanities datasets. He distinguishes completed engineering projects from independent study and does not claim unverified clinical validation or biomedical discoveries.",
+    "short": "AI engineer and data scientist independently studying neuroscience and psychology, with documented AI/ML and behavioral research-software projects.",
+    "long": "Arad's scientific interests center on neuroscience and psychology: cognition, learning, memory, emotion, behavior and the methods used to investigate them. He independently studies these subjects and is interested in rigorous psychological measurement and behavioral statistics. Documented projects include medical imaging, language models, NLP, RAG, agentic AI, behavioral-data analysis and reproducible research software. These projects do not imply completed neuroscience experiments, clinical validation or peer-reviewed scientific publications.",
     "engineering_approach": [
       "Problem definition",
       "Dataset preparation",
@@ -48,6 +48,10 @@
       "Documentation"
     ],
     "research_interests": [
+      "Independent neuroscience study: neural systems, cognition, memory, emotion and learning",
+      "Psychology: cognition, individual differences and behavioral research questions",
+      "Psychological measurement, quantitative methods and experimental design",
+      "Behavioral task and survey data analysis with reproducible statistical workflows",
       "Deep learning for medical imaging",
       "3D medical image segmentation",
       "Machine learning for healthcare research",
@@ -1116,13 +1120,16 @@
     },
     {
       "id": "neuroscience-transition",
-      "question": "What research interests does Arad study alongside AI engineering?",
-      "answer": "Arad studies psychology and neuroscience independently and is interested in quantitative research design and responsible statistical interpretation. His public AI and medical-imaging projects are documented separately from research interests.",
+      "question": "What are Arad's neuroscience and psychology interests, and how do they relate to AI?",
+      "answer": "Neuroscience and psychology are Arad's main scientific interests. He independently studies neural systems, attention, memory, learning, emotion, cognition and behavior. He is interested in behavioral experimental design and quantitative analysis. His public machine-learning and statistical projects are documented technical work, not claims of completed neuroscience experiments or clinical findings.",
       "related_tags": [
-        "neuroscience",
-        "quantitative psychology",
-        "self-study",
-        "research methodology"
+        "independent neuroscience study",
+        "psychology",
+        "cognitive processes",
+        "emotion",
+        "behavior",
+        "research methodology",
+        "statistics"
       ]
     }
   ],

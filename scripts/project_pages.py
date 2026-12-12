@@ -158,8 +158,8 @@ def render(project: dict[str, Any], site_url: str) -> str | None:
   <main id="main" class="shell">
     <header class="hero"><p class="eyebrow">Project case study · {esc(project.get('type', 'Research project'))}</p><h1>{esc(title)}</h1><p class="lede">{esc(lede)}</p><div class="hero-actions"><a class="action primary" href="{esc(source_url)}" target="_blank" rel="noopener noreferrer">{esc(source_label)} ↗</a>{download_link}<a class="action" href="/projects/#research-directions">Research directions</a></div></header>
     <aside class="research-continuum-note" aria-label="Engineering and research context">
-      <strong>AI engineering · Reproducible research</strong>
-      <p>This case study documents technical work, reported results and limitations. Independent study in psychology and neuroscience is described separately from completed engineering projects.</p>
+      <strong>Neuroscience &amp; psychology · Scientific direction</strong>
+      <p>This case study documents technical methods and results. I independently study neuroscience and psychology, with interests in cognition, memory, emotion and behavior. These research interests do not imply completed neuroscience experiments.</p>
       <a href="/projects/#research-directions">Explore projects and research directions ↗</a>
     </aside>
     <section aria-label="Reported project metrics" class="metrics">{metric_html}</section>

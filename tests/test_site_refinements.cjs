@@ -138,16 +138,16 @@ test('Skills page progressively enhances searchable, mobile-safe content', () =>
 });
 
 test('Homepage SEO scope, descriptions, and structured data remain accurate', () => {
-  assert.match(home,/AI Engineering &amp; Data Science/);
+  assert.match(home,/AI Engineering × Neuroscience &amp; Psychology/);
   assert.match(home,/AI engineering\./);
-  assert.match(home,/For research\./i);
+  assert.match(home,/For brain &amp; behavior\./i);
   const match = home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   assert.ok(match);
   const graph = JSON.parse(match[1])['@graph'];
   const person = graph.find(e=>e['@type']==='Person');
   const featured = graph.find(e=>e['@type']==='ItemList');
   assert.match(person.description,/AI engineer/i);
-  assert.match(person.description,/reproducible machine-learning/i);
+  assert.match(person.description,/independently studying neuroscience and psychology/i);
   assert.equal(featured.numberOfItems,featured.itemListElement.length);
   assert.equal(featured.numberOfItems,3);
   assert.ok(featured.itemListElement.every(item=>item.url.startsWith('https://aradmanamnaoon.github.io/projects/')));
@@ -159,7 +159,7 @@ test('Neuroscience homepage preserves the branded dot backdrop and all prior pro
   const neuroCss = read('assets/css/neuro-focus.css');
   const motionCss = read('assets/css/motion.css');
   assert.match(home,/href="\/assets\/css\/neuro-focus\.css\?v=/);
-  for (const id of ['research-software','research-statistics','research-medical-ai','research-nlp'])
+  for (const id of ['research-neuroscience','research-psychology','research-methods','research-ai'])
     assert.ok(home.includes('id="' + id + '"'), 'missing research focus ' + id);
   assert.equal((home.match(/class="story-panel"/g)||[]).length,6);
   assert.ok(home.includes('id="skills"') && home.includes('id="projects"'));
@@ -179,10 +179,10 @@ test('Projects research introduction uses the coherent neuroscience layout witho
   assert.equal((archive.match(/class="neuro-arc-field"/g) || []).length, 4);
   assert.match(archive, /AUTO:RESEARCH_PROJECTS:START/);
   assert.match(archive, /id="selected-projects"/);
-  for (const label of ['Research software','Quantitative psychology','Medical imaging','NLP and language models']) {
+  for (const label of ['Neuroscience &amp; behavior','Psychology &amp; cognition','Behavioral research methods','AI for scientific research']) {
     assert.match(archive, new RegExp(label, 'i'), label);
   }
-  assert.match(skillsPage, /AI and data science/i);
+  assert.match(skillsPage, /brain &amp; behavior research/i);
   for (const forbidden of ['neuroimaging','computational neuroscience','neuroinformatics','neuropharmacology','brain genomics']) {
     assert.ok(!archive.toLowerCase().includes(forbidden), forbidden);
     assert.ok(!home.toLowerCase().includes(forbidden), forbidden);
@@ -191,7 +191,7 @@ test('Projects research introduction uses the coherent neuroscience layout witho
   assert.match(skillsPage, /id="skills-explorer"/);
   assert.match(sharedCss, /\.neuro-arc-layout/);
   assert.match(sharedCss, /\.research-continuum-note/);
-  assert.match(siteUi, /Independent study in psychology and neuroscience/);
+  assert.match(siteUi, /My main scientific interests are neuroscience and psychology/);
   assert.doesNotThrow(() => new Function(siteUi));
 });
 

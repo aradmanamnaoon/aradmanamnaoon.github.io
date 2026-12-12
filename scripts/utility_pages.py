@@ -17,9 +17,9 @@ def esc(value: Any) -> str:
 
 def search_entries(projects: list[dict[str, Any]]) -> list[dict[str, str]]:
     entries = [
-        {"title": "Home — Seyyed Arad Hosseini Moghaddam", "url": "/", "summary": "AI engineer documenting medical imaging, NLP, language models and reproducible ML research software.", "terms": "portfolio contact CV research medical imaging NLP data science reproducible ML"},
-        {"title": "Projects and research directions", "url": "/projects/", "summary": "Evidence-led AI engineering projects, research software, statistical analysis and independent academic interests.", "terms": "projects research medical imaging language models machine learning AI RAG Flutter statistics psychology humanities"},
-        {"title": "Skills and tools", "url": "/skills/", "summary": "Complete inventory of AI engineering, data-science and research-software skills.", "terms": "skills PyTorch MONAI Python SQL Flutter Hugging Face"},
+        {"title": "Home — Seyyed Arad Hosseini Moghaddam", "url": "/", "summary": "Neuroscience and psychology interests in cognition, memory and behavior, supported by documented AI engineering and behavioral data analyses.", "terms": "portfolio neuroscience psychology cognition emotion memory learning behavior research medical imaging NLP data science reproducible ML"},
+        {"title": "Projects and research directions", "url": "/projects/", "summary": "Neuroscience and psychology research direction with documented behavioral statistics, machine learning and research-software projects.", "terms": "projects neuroscience psychology behavioral research cognition learning emotion memory medical imaging language models machine learning AI statistics humanities"},
+        {"title": "Skills and tools", "url": "/skills/", "summary": "AI engineering, statistics and research-software skills supporting neuroscience and psychology interests under independent study.", "terms": "skills PyTorch MONAI Python SQL Flutter Hugging Face"},
     ]
     for project in projects:
         study = project.get("caseStudy") or {}
@@ -48,7 +48,7 @@ def render(kind: str, projects: list[dict[str, Any]]) -> str:
         extra = ""
     elif kind == "search":
         title, eyebrow, heading = "Search the portfolio | Arad", "Portfolio search", "Find a project or skill."
-        intro = "Search existing AI projects, medical imaging, language models, statistical research and the complete skills inventory. Results stay on this site."
+        intro = "Search neuroscience and psychology interests, behavioral research, AI projects and the complete technical skills inventory. Results stay on this site."
         action = ""
         extra = '<section class="utility-results" aria-labelledby="results-title"><h2 id="results-title">Results</h2><p id="search-status" role="status" aria-live="polite">Enter a term to search the portfolio.</p><div id="search-results"></div></section>'
     else:
@@ -100,7 +100,7 @@ def render(kind: str, projects: list[dict[str, Any]]) -> str:
     {extra}
     <section class="utility-directory" aria-labelledby="directory-title"><h2 id="directory-title">Explore the portfolio</h2><div>{links}</div></section>
   </main>
-  <footer class="utility-footer">Seyyed Arad Hosseini Moghaddam · AI engineering and data science</footer>
+  <footer class="utility-footer">Seyyed Arad Hosseini Moghaddam · Neuroscience, psychology and AI engineering</footer>
   <script src="/assets/js/site-ui.js" defer></script>
   <script src="/animations.js?v=20261011-motion-exp-v8" defer></script>
   <script src="/assets/js/brand-icons.js?v=20261011-brands-v7" defer></script>

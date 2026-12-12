@@ -135,9 +135,9 @@ def render(output):
     y = PAGE_H - 174
     y = section(c, 'Professional profile', y)
     y = lines(c,
-        'I build inspectable machine-learning systems across 3D medical imaging, Persian language models, '
-        'agentic retrieval, and dataset-leakage auditing. My developing research direction connects '
-        'reproducible AI engineering with psychology and neuroscience.',
+        'I independently study neuroscience and psychology, focusing on cognition, emotion, memory and behavior. '
+        'My documented engineering background includes medical imaging, Persian language models, '
+        'agentic retrieval, statistical analysis and reproducible research software.',
         LEFT, y, size=9.35, leading=13.2)
     y -= 14
     y = section(c, 'Selected technical work', y)
@@ -183,8 +183,8 @@ def render(output):
     y -= 12
     y = section(c, 'Research direction', y)
     y = lines(c,
-        'Quantitative psychology, transparent benchmark design, medical AI evaluation, '
-        'data provenance, and reproducible scientific software. Interested in well-scoped research collaborations.',
+        'Independent study of neuroscience and psychology; interest in cognition, learning and behavioral '
+        'measurement. Technical foundation in statistical modeling, reproducibility and AI engineering.',
         LEFT, y, size=9.0, leading=12.8)
 
     # Footer - also clarifies evidence/credentials without weakening the lead.

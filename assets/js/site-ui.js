@@ -65,10 +65,11 @@
       context.className = 'research-continuum-note';
       context.setAttribute('aria-label', 'Current interdisciplinary research direction');
       context.innerHTML =
-        '<strong>AI engineering · Reproducible research</strong>' +
+        '<strong>Neuroscience &amp; psychology · Scientific direction</strong>' +
         '<p>This case study documents technical work, reported results and limitations. ' +
-        'Independent study in psychology and neuroscience is separate from completed ' +
-        'engineering projects.</p>' +
+        'My main scientific interests are neuroscience and psychology: cognition, ' +
+        'memory, emotion and behavior. These are under independent study and ' +
+        'are separate from completed engineering results.</p>' +
         '<a href="/projects/#research-directions">Explore projects and research directions ↗</a>';
       const heading = projectMain.querySelector('header');
       if (heading) heading.insertAdjacentElement('afterend', context);

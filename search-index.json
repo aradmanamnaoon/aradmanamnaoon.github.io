@@ -2,20 +2,20 @@
   {
     "title": "Home — Seyyed Arad Hosseini Moghaddam",
     "url": "/",
-    "summary": "AI engineer documenting medical imaging, NLP, language models and reproducible ML research software.",
-    "terms": "portfolio contact CV research medical imaging NLP data science reproducible ML"
+    "summary": "AI engineer independently studying neuroscience and psychology—cognition, emotion, memory, learning and behavior—with documented AI/ML and statistical projects.",
+    "terms": "neuroscience psychology cognition emotion memory learning behavior brain mind portfolio research AI statistics CV"
   },
   {
     "title": "Projects and research directions",
     "url": "/projects/",
-    "summary": "Evidence-led AI engineering projects, research software, statistical analysis and independent academic interests.",
-    "terms": "projects research medical imaging language models machine learning AI RAG Flutter statistics psychology humanities"
+    "summary": "Neuroscience and psychology research interests alongside documented behavioral statistics, AI systems and reproducible software.",
+    "terms": "neuroscience psychology behavioral research cognitive science memory emotion psychology projects AI statistics reproducibility"
   },
   {
     "title": "Skills and tools",
     "url": "/skills/",
-    "summary": "Complete inventory of AI engineering, data-science and research-software skills.",
-    "terms": "skills PyTorch MONAI Python SQL Flutter Hugging Face"
+    "summary": "Technical skills in AI, statistics and research software, with an independent neuroscience and psychology focus.",
+    "terms": "skills PyTorch MONAI Python SQL Flutter Hugging Face neuroscience psychology behavioral research methods cognition"
   },
   {
     "title": "Persian GPT — Transformer From Scratch",

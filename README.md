@@ -2,11 +2,13 @@
 
 **AI Engineer & Data Scientist** · `ARADMANAMNAOON`
 
-My established foundation is **AI engineering and data science**: medical imaging,
-deep learning, Persian language models, NLP, fine-tuning, RAG, agentic AI,
-software engineering, and reproducible evaluation. I independently study
-psychology and neuroscience alongside my technical work. My public project
-results are documented separately from research interests and future directions.
+My scientific interests are **neuroscience and psychology**, including
+attention, memory, emotion, learning, cognition and behavior. I study these
+subjects independently and am developing the research-methods background
+needed to ask testable questions. My established technical foundation is
+**AI engineering and data science**, including deep learning, language models,
+medical imaging, quantitative data analysis and reproducible software.
+Public technical projects are not presented as completed neuroscience research.
 
 [Portfolio](https://aradmanamnaoon.github.io/) ·
 [Research profile](https://aradmanamnaoon.github.io/research/) · [Full skills](https://aradmanamnaoon.github.io/skills/) · [Projects](https://aradmanamnaoon.github.io/projects/) · [Technical
@@ -14,17 +16,21 @@ Writing](https://aradmanamnaoon.github.io/blog/) · [Hugging
 Face](https://huggingface.co/aradmanamnaoon) ·
 [LinkedIn](https://www.linkedin.com/in/seyyed-arad-hosseini-moghaddam)
 
-## Research interests and methodology
+## Neuroscience and psychology: scientific direction
 
-- **Research software:** building transparent and reproducible tools for
-  data analysis, evidence handling and evaluation.
-- **Quantitative psychology:** statistical modeling, study design, data
-  quality and transparent reporting.
-- **Reproducible ML:** reliable baselines, evaluation, research software
-  and openly documented limitations.
+- **Neuroscience and behavior:** independent study of neural systems and
+  the biological foundations of cognition, learning, emotion and memory.
+- **Psychology:** cognition, individual differences, emotional processes,
+  psychological measurement and behavioral research questions.
+- **Research methods:** quantitative psychology, experimental design,
+  statistical modeling, data-quality checks and careful interpretation.
+- **Technical foundation:** reproducible AI/ML and research software,
+  with potential applications to psychological and neuroscientific questions.
 
-These are areas of interest and ongoing study, not claims of completed
-biomedical experiments, clinical validation or institutional affiliations.
+**Evidence boundary:** neuroscience and psychology are ongoing independent
+study interests. Existing engineering and behavioral-data projects are
+documented separately; no clinical discoveries, academic appointments or
+peer-reviewed neuroscience publications are claimed.
 
 ## What I work on
 

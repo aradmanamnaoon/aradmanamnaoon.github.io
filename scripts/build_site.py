@@ -2729,15 +2729,15 @@ def generate_llms_txt(
             work.append(f"- [{title}]({project['url']}): {description}")
     content = f"""# Seyyed Arad Hosseini Moghaddam
 
-AI engineer and data scientist with documented projects in medical imaging, deep learning, NLP, language models, agentic AI and reproducible evaluation. He also studies psychology and neuroscience independently. Research interests are distinguished from completed engineering results, with no undocumented clinical findings, publications or institutional affiliations claimed.
+AI engineer and data scientist whose main scientific interests are neuroscience and psychology: cognition, learning, emotion, memory and behavior. These subjects are under independent study. Documented technical work includes behavioral data analysis, medical imaging, deep learning, NLP, language models, agentic AI and reproducible research software; no completed neuroscience experiments, clinical discoveries, academic appointments or publications are implied.
 
-## Current research interests
+## Scientific direction: neuroscience and psychology
 
-- Research software: traceable data processing, evaluation, reproducibility and scientific tools.
-- Quantitative psychology: statistical methods, study design, data quality and responsible interpretation.
-- Independent neuroscience study: foundations in neural systems and research methodology.
-- Status: interests under study are not presented as completed biomedical experiments.
-
+- Neuroscience: independently studying neural systems, cognition, memory, learning, emotion and the biological basis of behavior.
+- Psychology: interested in cognitive processes, emotional experience, individual differences and psychological measurement.
+- Behavioral research methods: working with task and survey data, statistical models, experimental design and interpretation limits.
+- Technical tools: documented AI engineering, language models, reproducible evaluation and research software.
+- Evidence boundary: independent study and future research questions are separate from reported technical and behavioral-data results.
 
 ## Primary pages
 - [Projects and research directions]({SITE_URL}/projects/): Public projects, research interests, documented methods, metrics, and limitations across medical AI, Persian language modeling, NLP, RAG, agentic AI, humanities data, and software.
