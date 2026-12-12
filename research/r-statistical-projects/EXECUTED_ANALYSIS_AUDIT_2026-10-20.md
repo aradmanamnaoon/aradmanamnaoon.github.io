@@ -18,7 +18,7 @@
 - A single source participant file `sub-10159_task-scap_events.tsv` had SHA-256 `1971b171038dfabadaadd37520813047f56192d6613fe660edf5cc9c58f0c832`.
 - Existing R analysis script ran and generated log-reaction-time and accuracy mixed-model coefficient tables. The fit used an unbalanced ten-participant subset; coefficient stability, converged solutions, exclusion rates, task coding and external validity have **not** been approved.
 - Example *unchecked computational output* for the log-RT model: Load coefficient +0.03992584, SE 0.00668551; this number is **not** a scientific conclusion.
-- No fMRI, imaging or full-cohort analysis has been executed.
+- The full-cohort analysis has not been executed.
 
 ## MindHealth Observatory — BLOCKED
 

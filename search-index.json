@@ -2,19 +2,19 @@
   {
     "title": "Home — Seyyed Arad Hosseini Moghaddam",
     "url": "/",
-    "summary": "AI engineer with documented medical imaging, NLP and reproducible ML work; now independently studying advanced neuroscience and applications in brain genomics, neuroinformatics, neuroimaging and neuropharmacology.",
-    "terms": "portfolio contact CV graduate research neuroscience brain genomics neuroinformatics neuroimaging neuropharmacology"
+    "summary": "AI engineer documenting medical imaging, NLP, language models and reproducible ML research software.",
+    "terms": "portfolio contact CV research medical imaging NLP data science reproducible ML"
   },
   {
     "title": "Projects and research directions",
     "url": "/projects/",
-    "summary": "Evidence-led AI engineering projects, a neuroscience application roadmap, independent advanced neuroscience study and quantitative humanities interests.",
-    "terms": "projects research neuroscience genomics neuroinformatics neuroimaging neuropharmacology machine learning AI RAG Flutter statistics humanities"
+    "summary": "Evidence-led AI engineering projects, research software, statistical analysis and independent academic interests.",
+    "terms": "projects research medical imaging language models machine learning AI RAG Flutter statistics psychology humanities"
   },
   {
     "title": "Skills and tools",
     "url": "/skills/",
-    "summary": "Full, unchanged inventory of AI and engineering skills supporting an emerging neuroscience research direction.",
+    "summary": "Complete inventory of AI engineering, data-science and research-software skills.",
     "terms": "skills PyTorch MONAI Python SQL Flutter Hugging Face"
   },
   {

@@ -183,7 +183,7 @@ def render(output):
     y -= 12
     y = section(c, 'Research direction', y)
     y = lines(c,
-        'Computational psychology and neuroscience, transparent benchmark design, medical AI evaluation, '
+        'Quantitative psychology, transparent benchmark design, medical AI evaluation, '
         'data provenance, and reproducible scientific software. Interested in well-scoped research collaborations.',
         LEFT, y, size=9.0, leading=12.8)
 

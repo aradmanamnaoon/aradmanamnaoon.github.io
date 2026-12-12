@@ -1,15 +1,14 @@
 # Seyyed Arad Hosseini Moghaddam
 
-AI engineer and data scientist with documented projects in medical imaging, deep learning, NLP, language models, agentic AI and reproducible evaluation. Independently self-studying advanced neuroscience and exploring AI applications in brain genomics, neuroinformatics, neuroimaging and neuropharmacology. Ongoing quantitative humanities interests remain part of the portfolio. Public engineering projects are distinct from emerging neuroscience application directions; no undocumented experimental or clinical results, publications or institutional affiliations are claimed.
+AI engineer and data scientist with documented projects in medical imaging, deep learning, NLP, language models, agentic AI and reproducible evaluation. He also studies psychology and neuroscience independently. Research interests are distinguished from completed engineering results, with no undocumented clinical findings, publications or institutional affiliations claimed.
 
-## Current neuroscience study and applications
+## Current research interests
 
-- Brain genomics: genetic variation, gene expression, neural pathways and computational omics.
-- Neuroinformatics: neural data integration, quality checks, provenance and machine learning.
-- Neuroimaging: brain MRI and functional neuroimaging methods, building on existing 3D cardiac MRI segmentation work.
-- Neuropharmacology: drug mechanisms, psychopharmacology and computational psychiatry applications.
-- Independent advanced neuroscience self-study: neural circuits, anatomy, cellular and molecular biology, and pharmacology.
-- Status: active study and developing applications, not completed or clinically validated discoveries.
+- Research software: traceable data processing, evaluation, reproducibility and scientific tools.
+- Quantitative psychology: statistical methods, study design, data quality and responsible interpretation.
+- Independent neuroscience study: foundations in neural systems and research methodology.
+- Status: interests under study are not presented as completed biomedical experiments.
+
 
 ## Primary pages
 - [Projects and research directions](https://aradmanamnaoon.github.io/projects/): Public projects, research interests, documented methods, metrics, and limitations across medical AI, Persian language modeling, NLP, RAG, agentic AI, humanities data, and software.

@@ -20,7 +20,7 @@
 4. Quantify participant heterogeneity and rerun with alternative outlier cutoffs.
 
 ## Research limitations
-No fMRI analysis, psychiatric diagnosis, reliability validation or causal claim is established. The trial exclusion window and task timing definitions need independent validation. Models and R tests have not been run.
+This exploratory behavioral analysis does not establish a psychiatric diagnosis, reliability validation or causal relationship. The trial exclusion window and task timing definitions need independent validation. Models and R tests have not been run.
 
 ## Reproducibility status
 This directory contains the public methods and a bounded initial R analysis implementation for scientific review. The complete five-project staging archive was produced separately; no R execution, R unit test, Quarto build or resolved renv dependency snapshot has been observed. Run scientific quality gates before publication of results.
