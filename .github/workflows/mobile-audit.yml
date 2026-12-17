@@ -22,7 +22,7 @@ jobs:
         run: |
           node --check tests/mobile-smoke.cjs
           google-chrome --version
-      - name: Test phone/tablet overflow, navigation, touch and filters
+      - name: Test phone/tablet overflow, navigation and touch
         run: node tests/mobile-smoke.cjs
       - name: Test touch navigation and one-page sections
         run: |

@@ -137,7 +137,7 @@ async function run(mode) {
         console.log('[desktop] PASS', width + 'x' + height);
       }
       await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
-      await js(`document.querySelectorAll('nav.site-nav a')[2].click()`);
+      await js(`document.querySelectorAll('nav.site-nav a')[1].click()`);
       await until(() => js(`location.hash === '#interests'`), 'interest anchor');
       await js(`window.scrollTo(0, document.documentElement.scrollHeight)`);
       await delay(120);
@@ -175,7 +175,7 @@ async function run(mode) {
         const button = nav.querySelector('.nav-toggle');
         const links = nav.querySelector('.site-nav-links');
         button.click();
-        links.querySelectorAll('a')[2].click();
+        links.querySelectorAll('a')[1].click();
         return location.hash === '#interests' && button.getAttribute('aria-expanded') === 'false' && links.inert;
       })()`), 'mobile anchor closes menu');
       await visit(375, 812, true);
