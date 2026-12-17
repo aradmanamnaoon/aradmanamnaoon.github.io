@@ -1,23 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://aradmanamnaoon.github.io/</loc><priority>1.0</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/</loc><priority>0.9</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/skills/</loc><priority>0.8</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/persian-gpt-from-scratch/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/3d-cardiac-mri-segmentation/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/multi-agent-ai-research-assistant/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/researchweave/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/constellation/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/researchos/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/psylex-studio/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/psychology-data-audit/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/holdout-ledger/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/emotion-appraisal-video-audit/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/survey-response-integrity/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/psoriasis-wellbeing-audit/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/mindhealth-observatory/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/psychemetrics-atlas/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/schoolmind-global/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/replicationscope/</loc><priority>0.7</priority></url>
-  <url><loc>https://aradmanamnaoon.github.io/projects/neurobehavior-inference-lab/</loc><priority>0.7</priority></url>
 </urlset>

@@ -1,36 +1,19 @@
 # Seyyed Arad Hosseini Moghaddam
 
-AI engineer and data scientist whose main scientific interests are neuroscience and psychology: cognition, learning, emotion, memory and behavior. These subjects are under independent study. Documented technical work includes behavioral data analysis, medical imaging, deep learning, NLP, language models, agentic AI and reproducible research software; no completed neuroscience experiments, clinical discoveries, academic appointments or publications are implied.
+An independent neuroscience and psychology enthusiast with a background in AI engineering and data science.
 
-## Scientific direction: neuroscience and psychology
+## Main interests
+- Neuroscience and the biological foundations of cognition.
+- Psychology, cognition, emotion, learning, memory and behavior.
+- Computational approaches to scientific questions.
 
-- Neuroscience: independently studying neural systems, cognition, memory, learning, emotion and the biological basis of behavior.
-- Psychology: interested in cognitive processes, emotional experience, individual differences and psychological measurement.
-- Behavioral research methods: working with task and survey data, statistical models, experimental design and interpretation limits.
-- Technical tools: documented AI engineering, language models, reproducible evaluation and research software.
-- Evidence boundary: independent study and future research questions are separate from reported technical and behavioral-data results.
+## Relevant foundations
+- Statistical analysis, experimental design and data analysis.
+- Python, machine learning, deep learning and PyTorch.
 
-## Primary pages
-- [Projects and research directions](https://aradmanamnaoon.github.io/projects/): Public projects, research interests, documented methods, metrics, and limitations across medical AI, Persian language modeling, NLP, RAG, agentic AI, humanities data, and software.
-- [Skills and tools](https://aradmanamnaoon.github.io/skills/): Full categorized skills inventory based on the portfolio CV knowledge base.
-
-## Flagship work
-- [Persian GPT — Transformer From Scratch case study](https://aradmanamnaoon.github.io/projects/persian-gpt-from-scratch/): Public from-scratch Persian language-model artifact. A pinned metadata-only check counted 134,994,432 stored tensor elements in the exported safetensors file; the model card states a 110.4M architecture. Runtime tying and the reported evaluation have not been independently reproduced. [source project](https://huggingface.co/aradmanamnaoon/persian-lm-from-scratch)
-- [3D Cardiac MRI Segmentation case study](https://aradmanamnaoon.github.io/projects/3d-cardiac-mri-segmentation/): A research-oriented 3D left-atrium segmentation experiment using PyTorch, MONAI, and a two-class U-Net. It documents NIfTI loading, case-level splitting, mixed-precision training, sliding-window inference and an author-reported MSD Task02 Heart validation metric. [source project](https://github.com/aradmanamnaoon/medical-image-segmentation)
-- [AI Research Assistant Platform case study](https://aradmanamnaoon.github.io/projects/multi-agent-ai-research-assistant/): A multi-agent research assistant built with LangGraph, ChromaDB RAG, FastAPI, and LangSmith. Planning, retrieval, parallel research, tool execution, citation-grounded synthesis, bounded reflection, persistent state, and streaming are covered in the public implementation. [source project](https://github.com/aradmanamnaoon/ai-research-assistant-platform)
-- [ResearchWeave — Local-First Research Workbench case study](https://aradmanamnaoon.github.io/projects/researchweave/): A Rust/Slint desktop research workbench connecting literature and evidence, native PDF reading, dataset analysis, qualitative coding, manuscripts, provenance, and optional approval-gated AI. The published v0.3.0 early-access installers are not an independently certified stable release. [source project](https://github.com/aradmanamnaoon/researchweave)
-- [Constellation — Local-First Multi-Agent AI Workspace case study](https://aradmanamnaoon.github.io/projects/constellation/): An experimental, publicly available Rust/Tauri 2/Svelte 5 desktop workspace for attributed AI-agent conversations, model-provider selection, small task workflows and explicit, reviewed local actions. Source code is public; unsigned v0.1.2 Windows and Linux preview packages are available, but there is no production-certified release. [source project](https://github.com/aradmanamnaoon/constellation)
-
-## Areas of work
-- Deep learning, machine learning, medical imaging, and 3D image segmentation.
-- Statistics, exploratory analysis, and data science for humanities-related datasets.
-- Python, SQL, PyTorch, TensorFlow, MONAI, Hugging Face, Transformers, PEFT, LoRA, and QLoRA.
-- NLP, Persian language modeling, machine translation, RAG, LangChain, LangGraph, LangSmith, and MCP.
-- FastAPI, Docker, MLflow, Git, GitHub Actions, web development, Django, PyQt6, and Flutter for Android and iOS.
-
-## Public profiles
+## Profile
+- [Personal website](https://aradmanamnaoon.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/seyyed-arad-hosseini-moghaddam)
 - [GitHub](https://github.com/aradmanamnaoon)
-- [Hugging Face](https://huggingface.co/aradmanamnaoon)
-- [LinkedIn](https://www.linkedin.com/in/seyyed-arad-hosseini-moghaddam/)
 
-Completed projects are distinguished from research interests. Medical-imaging projects are not presented as clinically validated, and no undocumented academic affiliations are claimed.
+Neuroscience and psychology are areas of ongoing independent study, not claims of clinical practice or completed neuroscience research.

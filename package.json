@@ -1,27 +1,27 @@
 {
   "name": "my-intro-site",
   "version": "1.0.0",
-  "description": "Personal research portfolio for medical AI, machine learning, data science, and software projects.",
-  "main": "index.js",
+  "description": "Minimal one-page personal profile focused on neuroscience and psychology, with an AI engineering background.",
+  "private": true,
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
     "watch:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
-    "test": "python3 -m unittest discover -s tests -v && node --test tests/test_service_worker.cjs tests/test_motion.cjs tests/test_projects_experience.cjs tests/test_site_refinements.cjs tests/test_brand_skill_icons.cjs tests/test_interactions.cjs tests/test_theme_controls.cjs tests/test_site_audit.cjs",
+    "test": "node --test tests/test_one_page.cjs",
     "build:site": "python3 scripts/build_site.py",
     "build": "npm run build:css && python3 scripts/build_site.py",
     "validate": "python3 scripts/build_site.py --validate"
   },
   "keywords": [
-    "medical AI",
-    "deep learning",
-    "machine learning",
-    "medical imaging",
+    "neuroscience",
+    "psychology",
+    "cognitive science",
+    "computational neuroscience",
+    "AI engineering",
     "data science",
-    "humanities data",
-    "NLP",
-    "AI portfolio"
+    "Python",
+    "statistical analysis"
   ],
-  "author": "",
+  "author": "Seyyed Arad Hosseini Moghaddam",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
