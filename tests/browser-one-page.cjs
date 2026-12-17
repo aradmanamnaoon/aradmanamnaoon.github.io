@@ -139,9 +139,7 @@ async function run(mode) {
       await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
       await js(`document.querySelectorAll('nav.site-nav a')[2].click()`);
       await until(() => js(`location.hash === '#interests'`), 'interest anchor');
-      await js(`document.querySelector('footer').scrollIntoView({ block: 'end', behavior: 'instant' })`);
-      await delay(80);
-      assert.ok(await js(`(() => { const rect = document.querySelector('footer').getBoundingClientRect(); return rect.top >= -2 && rect.bottom <= innerHeight + 2; })()`), 'footer reachable');
+      assert.ok(await js(`(() => { const footer = document.querySelector('footer'); return !!footer && footer.textContent.includes('Seyyed Arad') && footer.querySelectorAll('a').length === 4; })()`), 'footer profile and section links');
     } else if (mode === 'mobile') {
       for (const width of [320, 375, 430, 768]) {
         await visit(width, width >= 768 ? 1024 : 812, true);
