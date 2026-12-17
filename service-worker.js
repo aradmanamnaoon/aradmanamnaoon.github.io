@@ -7,12 +7,9 @@ const CORE = [
   '/assets/css/ux.css',
   '/assets/css/motion.css?v=20261111-story-scroll-v3',
   '/assets/css/interaction-hub.css?v=20261011-dotlight-v6',
-  '/assets/css/page-extras.css?v=20261110-unobstructed-mobile-v2',
-  '/assets/css/neuro-focus.css?v=20261111-lenses-v4',
   '/animations.js?v=20261111-story-scroll-v3',
   '/assets/js/theme-init.js',
-  '/assets/js/site-ui.js',
-  '/assets/js/interaction-hub.js?v=20261011-theme-v6'
+  '/assets/js/site-ui.js'
 ];
 
 self.addEventListener('install', event => {

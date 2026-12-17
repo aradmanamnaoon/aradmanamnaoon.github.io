@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build, audit, and safely maintain this static GitHub Pages site.
+"""Build, audit, and safely maintain this one-page personal profile site.
 
-Responsibilities: project rendering, favicon injection, sitemap and robots
-generation, link checks, backups, dry runs, and rollback. The audit engine
+Responsibilities: profile-page validation, sitemap and robots generation,
+link checks, backups, dry runs, and rollback. The audit engine
 checks supported source, configuration, and content files under the
 repository, excluding generated, dependency, and VCS directories.
 `--fix-safe` applies only narrowly defined, repeatable fixes. Uncertain
@@ -42,14 +42,15 @@ from project_pages import generate as generate_project_pages
 from utility_pages import generate as generate_utility_pages
 
 SITE_URL = "https://aradmanamnaoon.github.io"
-SITE_NAME = "ARADMANAMNAOON"
+SITE_NAME = "Seyyed Arad Hosseini Moghaddam"
+ONE_PAGE_PROFILE = True
 GITHUB_USER = "aradmanamnaoon"
 HF_USER = "aradmanamnaoon"
 HERO_IMAGE_URL = f"{SITE_URL}/photo_2026-10-06_09-42-56.jpg"
 HERO_IMAGE_ALT = (
-    "Seyyed Arad Hosseini Moghaddam — AI Engineer and Data Scientist"
+    "Portrait of Seyyed Arad Hosseini Moghaddam"
 )
-HERO_IMAGE_TITLE = "Seyyed Arad Hosseini Moghaddam headshot"
+HERO_IMAGE_TITLE = "Seyyed Arad Hosseini Moghaddam portrait"
 HERO_IMAGE_WIDTH = 853
 HERO_IMAGE_HEIGHT = 1280
 MAX_PROJECTS_HOMEPAGE = 5
@@ -1499,16 +1500,7 @@ def audit_repo(root: Path, check_external: bool = False) -> list[Finding]:
                 for node in xml_root.iter()
                 if node.tag.endswith("}loc") or node.tag == "loc"
             }
-            expected = {
-                f"{SITE_URL}/",
-                f"{SITE_URL}/projects/",
-                f"{SITE_URL}/skills/",
-            }
-            expected.update(
-                f"{SITE_URL}/projects/{project['slug'].strip('/')}/"
-                for project in load_projects(root)
-                if project.get("caseStudy") and project.get("slug")
-            )
+            expected = {f"{SITE_URL}/"}
             for url in sorted(locs - expected):
                 findings.append(
                     Finding(
@@ -2683,12 +2675,7 @@ def remove_stale_injected_content(source: str) -> str:
 def generate_sitemap(
     root: Path, dry_run: bool, project_routes: Iterable[str] = ()
 ) -> None:
-    locations = [
-        (f"{SITE_URL}/", "1.0"),
-        (f"{SITE_URL}/projects/", "0.9"),
-        (f"{SITE_URL}/skills/", "0.8"),
-    ]
-    locations.extend((f"{SITE_URL}{route}", "0.7") for route in project_routes)
+    locations = [(f"{SITE_URL}/", "1.0")]
     xml = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -3230,7 +3217,57 @@ def cleanup_old_backups(root: Path, keep_days: int = 30) -> int:
     return removed
 
 
+def build_one_page_profile(root: Path, args: argparse.Namespace) -> int:
+    """Publish a single personal profile page and retire secondary HTML routes."""
+    legacy_pages = [
+        root / "projects" / "index.html",
+        root / "research" / "index.html",
+        root / "skills" / "index.html",
+        root / "search" / "index.html",
+    ]
+    projects_dir = root / "projects"
+    if projects_dir.is_dir():
+        legacy_pages.extend(projects_dir.glob("*/index.html"))
+    for page in legacy_pages:
+        if page.is_file():
+            if args.dry_run:
+                log(f"Would retire secondary route: {relpath(page, root)}")
+            else:
+                page.unlink()
+                log(f"Retired secondary route: {relpath(page, root)}")
+
+    generate_sitemap(root, args.dry_run)
+    generate_robots(root, args.dry_run)
+    llms = """# Seyyed Arad Hosseini Moghaddam
+
+An independent neuroscience and psychology enthusiast with a background in AI engineering and data science.
+
+## Main interests
+- Neuroscience and the biological foundations of cognition.
+- Psychology, cognition, emotion, learning, memory and behavior.
+- Computational approaches to scientific questions.
+
+## Relevant foundations
+- Statistical analysis, experimental design and data analysis.
+- Python, machine learning, deep learning and PyTorch.
+
+## Profile
+- [Personal website](https://aradmanamnaoon.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/seyyed-arad-hosseini-moghaddam)
+- [GitHub](https://github.com/aradmanamnaoon)
+
+Neuroscience and psychology are areas of ongoing independent study, not claims of clinical practice or completed neuroscience research.
+"""
+    atomic_write(root / "llms.txt", llms, args.dry_run)
+    findings = audit_repo(root, args.check_external)
+    format_findings(findings)
+    return 1 if any(item.severity in {"Critical", "High"} for item in findings) else 0
+
+
 def build_site(root: Path, args: argparse.Namespace) -> int:
+    if ONE_PAGE_PROFILE:
+        return build_one_page_profile(root, args)
+
     projects = load_projects(root)
     if projects:
         log(f"Loaded {len(projects)} project(s) from projects.json")
@@ -3333,7 +3370,7 @@ def build_site(root: Path, args: argparse.Namespace) -> int:
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Build and audit the static portfolio site."
+        description="Build and audit the one-page personal profile site."
     )
     parser.add_argument(
         "--root",

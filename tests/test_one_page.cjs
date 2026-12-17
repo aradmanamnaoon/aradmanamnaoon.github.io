@@ -18,7 +18,7 @@ test('homepage is a minimal, accessible one-page personal profile', () => {
   assert.match(body, /Statistical analysis/);
   assert.match(body, /Experimental design/);
   assert.match(body, /class="hero-portrait"[^>]+alt="Portrait of Seyyed Arad Hosseini Moghaddam"/);
-  assert.doesNotMatch(body, /project-card|selected work|CV assistant|cv-chat/i);
+  assert.doesNotMatch(body, /project-card|selected work|CV assistant|cv-chat|interaction-hub\.js/i);
   const nav = body.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0] || '';
   for (const id of ['about', 'interests', 'skills', 'contact']) assert.ok(nav.includes('href="#' + id + '"'));
   assert.match(nav, /href="\/"/);
