@@ -137,7 +137,7 @@ async function run(mode) {
         console.log('[desktop] PASS', width + 'x' + height);
       }
       await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
-      await js(`document.querySelectorAll('nav.site-nav a')[1].click()`);
+      await js(`document.querySelectorAll('nav.site-nav a')[2].click()`);
       await until(() => js(`location.hash === '#interests'`), 'interest anchor');
       await js(`window.scrollTo(0, document.documentElement.scrollHeight)`);
       await delay(120);
